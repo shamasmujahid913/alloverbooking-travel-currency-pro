@@ -18,10 +18,17 @@ A browser extension designed for international travelers, GCC residents, expatri
 - Saved currency pairs
 - Light and dark modes
 
-## Browser Availability
+## Download & Install
 
-- Microsoft Edge
-- Chrome-compatible extension
+[![Install on Microsoft Edge](https://img.shields.io/badge/Microsoft_Edge-Install_Extension-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/alloverbooking-travel-cur/ghohdldmpocogkhlncljibkcmgpngdgo)
+
+**Published version:** 1.2.0
+
+Available through the official Microsoft Edge Add-ons Store.
+
+For online currency conversion, visit:
+
+[AllOverBooking Global Currency Converter](https://alloverbooking.com/currency-converter/)
 
 ## Related Travel Tools
 
